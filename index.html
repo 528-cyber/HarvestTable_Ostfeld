@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+
+<head>
+    <title>Harvest Table</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="top">
+    <div class="cover text-center lobster-regular textshadow">
+        <p class="HT"><span class="harvest">Harvest</span> <span class="table">Table</span></p>
+        <p class="TD mb-4"><span class="community">A Community</span> <span class="dinner">Thanksgiving Dinner</span>
+        </p>
+        <div class="infoholder">
+            <p class="info"><span class="harvest">Saturday, November 28, 2026</span></p>
+            <p class="info"><span class="harvest">3:00 - 7:00 PM</span></p>
+            <p class="info"><span class="harvest">Marlboro Recreation Center, 1996 Recreation Way, Marlboro, NJ
+                    07746</span></p>
+        </div>
+    </div>
+
+    <nav class="bar">
+        <a href="#Menu" class="me-4 ms-4"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor"
+                class="bi bi-fork-knife" viewBox="0 0 16 16">
+                <path
+                    d="M13 .5c0-.276-.226-.506-.498-.465-1.703.257-2.94 2.012-3 8.462a.5.5 0 0 0 .498.5c.56.01 1 .13 1 1.003v5.5a.5.5 0 0 0 .5.5h1a.5.5 0 0 0 .5-.5zM4.25 0a.25.25 0 0 1 .25.25v5.122a.128.128 0 0 0 .256.006l.233-5.14A.25.25 0 0 1 5.24 0h.522a.25.25 0 0 1 .25.238l.233 5.14a.128.128 0 0 0 .256-.006V.25A.25.25 0 0 1 6.75 0h.29a.5.5 0 0 1 .498.458l.423 5.07a1.69 1.69 0 0 1-1.059 1.711l-.053.022a.92.92 0 0 0-.58.884L6.47 15a.971.971 0 1 1-1.942 0l.202-6.855a.92.92 0 0 0-.58-.884l-.053-.022a1.69 1.69 0 0 1-1.059-1.712L3.462.458A.5.5 0 0 1 3.96 0z" />
+            </svg></a>
+        <a href="#Schedule" class="me-4 ms-4"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor"
+                class="bi bi-calendar-week-fill" viewBox="0 0 16 16">
+                <path
+                    d="M4 .5a.5.5 0 0 0-1 0V1H2a2 2 0 0 0-2 2v1h16V3a2 2 0 0 0-2-2h-1V.5a.5.5 0 0 0-1 0V1H4zM16 14V5H0v9a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2M9.5 7h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5m3 0h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5M2 10.5a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zm3.5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5v-1a.5.5 0 0 1 .5-.5" />
+            </svg></a>
+        <a href="#Tickets" class="me-4 ms-4"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor"
+                class="bi bi-ticket-fill" viewBox="0 0 16 16">
+                <path
+                    d="M1.5 3A1.5 1.5 0 0 0 0 4.5V6a.5.5 0 0 0 .5.5 1.5 1.5 0 1 1 0 3 .5.5 0 0 0-.5.5v1.5A1.5 1.5 0 0 0 1.5 13h13a1.5 1.5 0 0 0 1.5-1.5V10a.5.5 0 0 0-.5-.5 1.5 1.5 0 0 1 0-3A.5.5 0 0 0 16 6V4.5A1.5 1.5 0 0 0 14.5 3z" />
+            </svg></a>
+        <a href="#About" class="me-4 ms-4"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor"
+                class="bi bi-info-circle-fill" viewBox="0 0 16 16">
+                <path
+                    d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16m.93-9.412-1 4.705c-.07.34.029.533.304.533.194 0 .487-.07.686-.246l-.088.416c-.287.346-.92.598-1.465.598-.703 0-1.002-.422-.758-1.319l.738-3.468c.064-.293.006-.399-.287-.47l-.451-.081.082-.381 2.29-.287zM8 5.5a1 1 0 1 1 0-2 1 1 0 0 1 0 2" />
+            </svg></a>
+        <a href="#Location" class="me-4 ms-4"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor"
+                class="bi bi-map-fill" viewBox="0 0 16 16">
+                <path fill-rule="evenodd"
+                    d="M16 .5a.5.5 0 0 0-.598-.49L10.5.99 5.598.01a.5.5 0 0 0-.196 0l-5 1A.5.5 0 0 0 0 1.5v14a.5.5 0 0 0 .598.49l4.902-.98 4.902.98a.5.5 0 0 0 .196 0l5-1A.5.5 0 0 0 16 14.5zM5 14.09V1.11l.5-.1.5.1v12.98l-.402-.08a.5.5 0 0 0-.196 0zm5 .8V1.91l.402.08a.5.5 0 0 0 .196 0L11 1.91v12.98l-.5.1z" />
+            </svg></a>
+    </nav>
+    <!-- end of nav -->
+    <button id="backToTopBtn" title="Go to top" aria-label="Back to top">↑ Top</button>
+    <img src="imgs/Banner.png" class="banner">
+    <div class="container">
+        <div id="Menu" class="menuholder">
+            <picture>
+                <source media="(min-width: 768px)" srcset="imgs/Menu.png">
+                <img src="imgs/MenuVert.png" class="menu">
+            </picture>
+
+        </div>
+    </div>
+    <img src="imgs/Banner.png" class="banner">
+
+
+    <section id="Schedule" class="schedule-section">
+        <div class="container py-5">
+
+            <div class="schedule-heading lobster-regular text-center mb-5">
+                <h2>Schedule</h2>
+            </div>
+
+            <div class="schedule-timeline">
+
+                <!-- Event 1 -->
+                <div class="schedule-item">
+                    <div class="schedule-time">3:00 PM</div>
+
+                    <div class="schedule-content">
+                        <span class="schedule-number">01</span>
+                        <h3>Doors Open</h3>
+
+                        <div class="schedule-tags">
+                            <span>Kids' Craft Corner</span>
+                            <span>Pumpkin Decorating</span>
+                            <span>Thankful Wall</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Event 2 -->
+                <div class="schedule-item">
+                    <div class="schedule-time">4:30 PM</div>
+
+                    <div class="schedule-content">
+                        <span class="schedule-number">02</span>
+                        <h3>Dinner is Served</h3>
+
+                        <div class="schedule-tags">
+                            <span>Roast Turkey</span>
+                            <span>Honey-Glazed Ham</span>
+                            <span>Stuffed Acorn Squash</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Event 3 -->
+                <div class="schedule-item">
+                    <div class="schedule-time">6:00 PM</div>
+
+                    <div class="schedule-content">
+                        <span class="schedule-number">03</span>
+                        <h3>Pie Contest + Desserts</h3>
+
+                        <div class="schedule-tags">
+                            <span>Pie Contest</span>
+                            <span>Pumpkin Pie</span>
+                            <span>Apple Pie</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Event 4 -->
+                <div class="schedule-item">
+                    <div class="schedule-time">6:45 PM</div>
+
+                    <div class="schedule-content">
+                        <span class="schedule-number">04</span>
+                        <h3>Food Bank Thank-You + Raffle</h3>
+
+                        <div class="schedule-tags">
+                            <span>Food Bank Thank-You</span>
+                            <span>Raffle</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <img src="imgs/Banner.png" class="banner">
+
+
+
+    <section id="Tickets" class="tickets-section">
+        <div class="container py-5">
+
+            <div class="tickets-heading text-center">
+                <h2 class="lobster-regular">Tickets</h2>
+            </div>
+
+            <div class="ticket-container">
+
+                <!-- Left side: Ticket information -->
+                <div class="ticket-main">
+
+                    <div class="ticket-top">
+                        <div>
+                            <span class="ticket-small-label">HARVEST TABLE 2026</span>
+                            <h3>Admission Tickets</h3>
+                        </div>
+
+                        <div class="ticket-icon">HT</div>
+                    </div>
+
+                    <div class="ticket-options">
+
+                        <div class="ticket-option">
+                            <span>Adults</span>
+                            <strong>$15</strong>
+                        </div>
+
+                        <div class="ticket-option">
+                            <span>Kids (4–12)</span>
+                            <strong>$8</strong>
+                        </div>
+
+                        <div class="ticket-option">
+                            <span>Under 4</span>
+                            <strong>FREE</strong>
+                        </div>
+
+                        <div class="ticket-option featured-ticket">
+                            <span>Family 4-Pack</span>
+                            <strong>$40</strong>
+                        </div>
+
+                    </div>
+
+                    <!-- Canned food discount -->
+                    <div class="food-drive">
+                        <div class="food-drive-icon">+</div>
+
+                        <div>
+                            <h4>Bring Cans, Save More!</h4>
+                            <p>
+                                Bring 3 canned goods and get
+                                <strong>$2 off each ticket.</strong>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="ticket-bottom">
+                        <div>
+                            <span class="rsvp-label">DON'T MISS OUT</span>
+                            <h4>RSVP by Friday, November 20</h4>
+                        </div>
+
+                        <a href="#" class="ticket-button">
+                            Buy Tickets
+                        </a>
+                    </div>
+
+                </div>
+
+                <!-- Right side: Event details -->
+                <div class="ticket-side">
+
+                    <span class="ticket-side-label">COME CELEBRATE</span>
+
+                    <h3>A Seat for Everyone.</h3>
+
+                    <p>
+                        Gather your family and friends for an evening
+                        of Thanksgiving food, activities, and community.
+                    </p>
+
+                    <div class="ticket-detail">
+                        <span>DATE</span>
+                        <strong>Saturday, November 28, 2026</strong>
+                    </div>
+
+                    <div class="ticket-detail">
+                        <span>TIME</span>
+                        <strong>3:00 - 7:00 PM</strong>
+                    </div>
+
+                    <div class="ticket-detail">
+                        <span>LOCATION</span>
+                        <strong>Marlboro Recreation Center</strong>
+                    </div>
+
+                    <div class="ticket-detail">
+                        <span>ADDRESS</span>
+                        <strong>1996 Recreation Way, Marlboro, NJ 07746</strong>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <img src="imgs/Banner.png" class="banner">
+
+
+    <section id="About" class="foodbank-section">
+        <div class="container py-5">
+
+            <div class="foodbank-layout">
+
+                <!-- Food Bank Introduction -->
+                <div class="foodbank-intro">
+
+                    <h2 class="lobster-regular">Donations</h2>
+
+                    <p>
+                        Harvest Table is about more than sharing a Thanksgiving
+                        meal. It's about making sure everyone in our community
+                        has food on their table.
+                    </p>
+
+                    <p>
+                        Every dollar from tickets and donations goes directly
+                        to the Harvest Hands Food Bank of Monmouth, helping
+                        provide meals to local families in need.
+                    </p>
+
+                    <div class="foodbank-highlight">
+                        <strong>100%</strong>
+                        <span><b>proceeds support the food bank</b></span>
+                    </div>
+                </div>
+
+                <!-- Donation Impact -->
+                <div class="foodbank-impact">
+
+                    <h3>Your Donation Makes a Difference</h3>
+                    <p class="impact-subtitle">
+                        See how far a little generosity can go.
+                    </p>
+
+                    <div class="impact-options">
+
+                        <div class="impact-item">
+                            <div class="impact-circle">
+                                <span>$10</span>
+                            </div>
+                            <h4>20 Meals</h4>
+                            <p>Help provide 20 meals</p>
+                        </div>
+
+                        <div class="impact-item">
+                            <div class="impact-circle">
+                                <span>$25</span>
+                            </div>
+                            <h4>50 Meals</h4>
+                            <p>Help provide 50 meals</p>
+                        </div>
+
+                        <div class="impact-item">
+                            <div class="impact-circle">
+                                <span>$50</span>
+                            </div>
+                            <h4>100 Meals</h4>
+                            <p>Help provide 100 meals</p>
+                        </div>
+
+                    </div>
+
+                    <a href="#tickets" class="foodbank-button">
+                        Make a Difference
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <img src="imgs/Banner.png" class="banner">
+
+
+    <section id="Location" class="location-section">
+        <div class="container py-5">
+
+            <div class="location-heading text-center">
+                <h2 class="lobster-regular">Location</h2>
+            </div>
+
+            <div class="location-layout">
+
+                <!-- Location information -->
+                <div class="location-info">
+
+                    <span class="location-small-label">OUR EVENT LOCATION</span>
+
+                    <h3>Marlboro Recreation Center</h3>
+
+                    <div class="location-detail">
+                        <span class="location-icon">01</span>
+                        <div>
+                            <h4>ADDRESS</h4>
+                            <p>
+                                1996 Recreation Way,<br>
+                                Marlboro, NJ 07746
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="location-detail">
+                        <span class="location-icon">02</span>
+                        <div>
+                            <h4>PARKING</h4>
+                            <p>Free parking is available at the recreation center.</p>
+                        </div>
+                    </div>
+
+                    <div class="location-detail">
+                        <span class="location-icon">03</span>
+                        <div>
+                            <h4>ACCESSIBILITY</h4>
+                            <p>Accessible entrance available.</p>
+                        </div>
+                    </div>
+
+                    <a href="https://www.google.com/maps/search/?api=1&query=Marlboro+Recreation+Center%2C+1996+Recreation+Way%2C+Marlboro%2C+NJ+07746"
+                        target="_blank" rel="noopener noreferrer" class="location-button">
+                        Get Directions
+                    </a>
+
+                </div>
+
+                <!-- Google Maps -->
+                <div class="location-map">
+
+                    <div class="map-container">
+
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3041.6732877360328!2d-74.26493409999999!3d40.3274079!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c3d257e1c4dd13%3A0xdb4bd63eb7b3058a!2sMarlboro%20Recreation%20Center!5e0!3m2!1sen!2sus!4v1796116199665!5m2!1sen!2sus"
+                            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="strict-origin-when-cross-origin"></iframe>
+
+                    </div>
+
+                    <div class="map-caption">
+                        <span>FIND US HERE</span>
+                        <p>Marlboro Recreation Center · Marlboro, NJ</p>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h2 class="lobster-regular">Harvest Table</h2>
+                <p>A Community Thanksgiving Dinner</p>
+                <span>Hosted by Marlboro Neighbors Helping Neighbors</span>
+            </div>
+            <div class="footer-image">
+                <img src="imgs/Handshake.png">
+            </div>
+
+            <div class="footer-contact">
+                <h3>Get in Touch</h3>
+                <a href="mailto:harvesttable@example.org">
+                    harvesttable@example.org
+                </a>
+                <a href="tel:7325550148">
+                    (732) 555-0148
+                </a>
+            </div>
+        </div>
+
+        <div class="footer-bottom justify-content-center">
+            <span>2026 Marlboro Neighbors Helping Neighbors</span>
+        </div>
+    </footer>
+    <!-- Bootstrap JavaScript Bundle (includes Popper) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
